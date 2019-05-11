@@ -10,3 +10,20 @@ There are couple of stacks that I used in this project such as:
 * Vue-Router
 * Babel
 * Bootstrap 4
+
+This project also has three main components:
+1. MainContent -> It component for displaying Blog.psd
+2. Header
+3. Footer
+
+Components Tree
+
+App
+   ------> Header
+   ------> MainContent
+                     ----> Items
+                     ----> Categories
+                     ----> Search
+                     ----> Posts
+                               ----> Post
+   ------> Footer
